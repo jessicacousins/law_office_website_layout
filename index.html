@@ -1,0 +1,1958 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boston Legal Group | Premier Massachusetts Law Firm</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Source+Sans+Pro:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --primary: #0a2463;
+        --primary-light: #1e3a8a;
+        --secondary: #2c5282;
+        --accent: #3182ce;
+        --light: #f8fafc;
+        --white: #ffffff;
+        --dark: #1a202c;
+        --gray: #4a5568;
+        --light-gray: #e2e8f0;
+        --medium-gray: #cbd5e0;
+        --dark-gray: #2d3748;
+        --gold: #d69e2e;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Source Sans Pro", sans-serif;
+        line-height: 1.6;
+        color: var(--dark);
+        background-color: var(--white);
+        overflow-x: hidden;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "Playfair Display", serif;
+        font-weight: 700;
+        color: var(--primary);
+        margin-bottom: 15px;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      /* Header Styles */
+      header {
+        background-color: var(--white);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        transition: all 0.3s ease;
+      }
+
+      .header-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 0;
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+      }
+
+      .logo i {
+        font-size: 2.2rem;
+        margin-right: 12px;
+        color: var(--primary);
+      }
+
+      .logo h1 {
+        font-size: 1.8rem;
+        font-weight: 700;
+        margin-bottom: 0;
+      }
+
+      .logo span {
+        color: var(--gold);
+      }
+
+      nav ul {
+        display: flex;
+        list-style: none;
+      }
+
+      nav ul li {
+        margin-left: 30px;
+      }
+
+      nav ul li a {
+        color: var(--dark);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1rem;
+        position: relative;
+        transition: color 0.3s;
+      }
+
+      nav ul li a::after {
+        content: "";
+        position: absolute;
+        bottom: -5px;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background-color: var(--accent);
+        transition: width 0.3s;
+      }
+
+      nav ul li a:hover {
+        color: var(--primary);
+      }
+
+      nav ul li a:hover::after {
+        width: 100%;
+      }
+
+      .contact-info {
+        display: flex;
+        align-items: center;
+      }
+
+      .contact-info a {
+        color: var(--dark);
+        margin-left: 20px;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        transition: color 0.3s;
+        font-weight: 600;
+      }
+
+      .contact-info a:hover {
+        color: var(--primary);
+      }
+
+      .contact-info i {
+        margin-right: 8px;
+        color: var(--primary);
+      }
+
+      /* Hero Section */
+      .hero {
+        background: linear-gradient(
+            135deg,
+            rgba(10, 36, 99, 0.95),
+            rgba(44, 82, 130, 0.9)
+          ),
+          url("https://images.unsplash.com/photo-1589829085413-56de8ae18c73?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80")
+            no-repeat center center/cover;
+        height: 700px;
+        display: flex;
+        align-items: center;
+        color: white;
+        text-align: center;
+        position: relative;
+      }
+
+      .hero-content {
+        max-width: 900px;
+        margin: 0 auto;
+        position: relative;
+        z-index: 2;
+      }
+
+      .hero h2 {
+        font-size: 3.8rem;
+        margin-bottom: 25px;
+        color: white;
+        font-weight: 900;
+        line-height: 1.2;
+      }
+
+      .hero p {
+        font-size: 1.5rem;
+        margin-bottom: 35px;
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+        font-weight: 300;
+        line-height: 1.6;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 16px 35px;
+        background-color: var(--gold);
+        color: white;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 1.1rem;
+        transition: all 0.3s ease;
+        border: none;
+        cursor: pointer;
+        box-shadow: 0 4px 15px rgba(214, 158, 46, 0.3);
+      }
+
+      .btn:hover {
+        background-color: #b7791f;
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px rgba(214, 158, 46, 0.4);
+      }
+
+      .btn-outline {
+        background-color: transparent;
+        border: 2px solid white;
+        color: white;
+        margin-left: 15px;
+      }
+
+      .btn-outline:hover {
+        background-color: white;
+        color: var(--primary);
+      }
+
+      /* Section Styles */
+      section {
+        padding: 100px 0;
+      }
+
+      .section-title {
+        text-align: center;
+        margin-bottom: 60px;
+      }
+
+      .section-title h2 {
+        font-size: 2.8rem;
+        color: var(--primary);
+        margin-bottom: 15px;
+        position: relative;
+        display: inline-block;
+      }
+
+      .section-title h2::after {
+        content: "";
+        position: absolute;
+        bottom: -12px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 4px;
+        background-color: var(--gold);
+      }
+
+      .section-title p {
+        color: var(--gray);
+        max-width: 700px;
+        margin: 25px auto 0;
+        font-size: 1.1rem;
+        line-height: 1.7;
+      }
+
+      /* About Section */
+      .about {
+        background-color: var(--light);
+      }
+
+      .about-content {
+        display: flex;
+        gap: 60px;
+        align-items: center;
+      }
+
+      .about-text {
+        flex: 1;
+      }
+
+      .about-text h3 {
+        font-size: 2.2rem;
+        color: var(--primary);
+        margin-bottom: 25px;
+        font-weight: 700;
+      }
+
+      .about-text p {
+        margin-bottom: 20px;
+        color: var(--gray);
+        font-size: 1.05rem;
+        line-height: 1.8;
+      }
+
+      .about-text .highlight {
+        color: var(--secondary);
+        font-weight: 600;
+      }
+
+      .about-image {
+        flex: 1;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        position: relative;
+      }
+
+      .about-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+        transition: transform 0.5s ease;
+      }
+
+      .about-image:hover img {
+        transform: scale(1.03);
+      }
+
+      .stats-container {
+        display: flex;
+        margin-top: 40px;
+        gap: 30px;
+      }
+
+      .stat-item {
+        flex: 1;
+        text-align: center;
+        padding: 25px;
+        background-color: var(--white);
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.03);
+        transition: transform 0.3s ease;
+      }
+
+      .stat-item:hover {
+        transform: translateY(-5px);
+      }
+
+      .stat-item i {
+        font-size: 2.5rem;
+        color: var(--primary);
+        margin-bottom: 15px;
+      }
+
+      .stat-item h4 {
+        font-size: 2.2rem;
+        color: var(--primary);
+        margin-bottom: 5px;
+      }
+
+      .stat-item p {
+        color: var(--gray);
+        font-size: 0.95rem;
+        font-weight: 500;
+      }
+
+      /* Practice Areas Section */
+      .practice-areas {
+        background-color: var(--white);
+      }
+
+      .practice-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+      }
+
+      .practice-card {
+        background-color: var(--light);
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        transition: all 0.4s ease;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .practice-card:hover {
+        transform: translateY(-15px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      }
+
+      .practice-card-header {
+        background-color: var(--primary);
+        padding: 25px;
+        text-align: center;
+      }
+
+      .practice-card-header i {
+        font-size: 3rem;
+        color: var(--gold);
+        margin-bottom: 15px;
+      }
+
+      .practice-card-header h3 {
+        font-size: 1.6rem;
+        color: white;
+        margin-bottom: 0;
+      }
+
+      .practice-card-content {
+        padding: 30px;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .practice-card-content p {
+        color: var(--gray);
+        margin-bottom: 25px;
+        font-size: 1rem;
+        line-height: 1.7;
+        flex-grow: 1;
+      }
+
+      .practice-card-content a {
+        color: var(--primary);
+        text-decoration: none;
+        font-weight: 600;
+        display: inline-flex;
+        align-items: center;
+        transition: color 0.3s;
+        font-size: 1rem;
+      }
+
+      .practice-card-content a:hover {
+        color: var(--secondary);
+      }
+
+      .practice-card-content a i {
+        margin-left: 8px;
+        transition: transform 0.3s;
+      }
+
+      .practice-card-content a:hover i {
+        transform: translateX(5px);
+      }
+
+      /* Offices Section */
+      .offices {
+        background-color: var(--light);
+      }
+
+      .offices-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+      }
+
+      .office-card {
+        background-color: var(--white);
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        transition: all 0.4s ease;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .office-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      }
+
+      .office-card-img {
+        height: 200px;
+        overflow: hidden;
+      }
+
+      .office-card-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+      }
+
+      .office-card:hover .office-card-img img {
+        transform: scale(1.05);
+      }
+
+      .office-card-content {
+        padding: 25px;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .office-card-content h3 {
+        font-size: 1.5rem;
+        color: var(--primary);
+        margin-bottom: 15px;
+      }
+
+      .office-card-content p {
+        color: var(--gray);
+        margin-bottom: 8px;
+        font-size: 1rem;
+        display: flex;
+        align-items: flex-start;
+      }
+
+      .office-card-content p i {
+        color: var(--primary);
+        margin-right: 10px;
+        margin-top: 5px;
+        font-size: 0.9rem;
+        width: 15px;
+      }
+
+      /* Team Section */
+      .team {
+        background-color: var(--white);
+      }
+
+      .team-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+      }
+
+      .team-member {
+        background-color: var(--light);
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        transition: all 0.4s ease;
+        text-align: center;
+      }
+
+      .team-member:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      }
+
+      .team-member-img {
+        height: 280px;
+        overflow: hidden;
+      }
+
+      .team-member-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+      }
+
+      .team-member:hover .team-member-img img {
+        transform: scale(1.05);
+      }
+
+      .team-member-content {
+        padding: 25px;
+      }
+
+      .team-member-content h3 {
+        font-size: 1.4rem;
+        color: var(--primary);
+        margin-bottom: 5px;
+      }
+
+      .team-member-content h4 {
+        font-size: 1rem;
+        color: var(--gold);
+        font-weight: 600;
+        margin-bottom: 15px;
+        font-family: "Source Sans Pro", sans-serif;
+      }
+
+      .team-member-content p {
+        color: var(--gray);
+        font-size: 0.95rem;
+        line-height: 1.6;
+      }
+
+      .team-member-social {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 20px;
+      }
+
+      .team-member-social a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 36px;
+        height: 36px;
+        background-color: var(--primary);
+        color: white;
+        border-radius: 50%;
+        transition: all 0.3s ease;
+      }
+
+      .team-member-social a:hover {
+        background-color: var(--gold);
+        transform: translateY(-3px);
+      }
+
+      /* Testimonials Section */
+      .testimonials {
+        background-color: var(--light);
+      }
+
+      .testimonials-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 30px;
+      }
+
+      .testimonial-card {
+        background-color: var(--white);
+        border-radius: 15px;
+        padding: 30px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        position: relative;
+      }
+
+      .testimonial-card::before {
+        content: "\f10d";
+        font-family: "Font Awesome 5 Free";
+        font-weight: 900;
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        font-size: 2rem;
+        color: var(--light-gray);
+        opacity: 0.5;
+      }
+
+      .testimonial-content {
+        margin-bottom: 20px;
+        padding-left: 20px;
+      }
+
+      .testimonial-content p {
+        color: var(--gray);
+        font-size: 1rem;
+        line-height: 1.7;
+        font-style: italic;
+      }
+
+      .testimonial-author {
+        display: flex;
+        align-items: center;
+      }
+
+      .testimonial-author img {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-right: 15px;
+        border: 3px solid var(--light-gray);
+      }
+
+      .testimonial-author-info h4 {
+        font-size: 1.1rem;
+        color: var(--primary);
+        margin-bottom: 5px;
+      }
+
+      .testimonial-author-info p {
+        color: var(--gray);
+        font-size: 0.9rem;
+      }
+
+      /* Contact Section */
+      .contact {
+        background-color: var(--white);
+      }
+
+      .contact-container {
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+      }
+
+      .contact-info {
+        background-color: var(--light);
+        padding: 50px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+      }
+
+      .contact-info h3 {
+        font-size: 2rem;
+        color: var(--primary);
+        margin-bottom: 30px;
+        font-weight: 700;
+      }
+
+      .contact-items {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+      }
+
+      .contact-item {
+        display: flex;
+        align-items: flex-start;
+      }
+
+      .contact-item i {
+        font-size: 1.8rem;
+        color: var(--primary);
+        margin-right: 20px;
+        margin-top: 5px;
+      }
+
+      .contact-item-text h4 {
+        font-size: 1.3rem;
+        color: var(--primary);
+        margin-bottom: 8px;
+        font-weight: 600;
+      }
+
+      .contact-item-text p {
+        color: var(--gray);
+        font-size: 1rem;
+        line-height: 1.6;
+      }
+
+      .contact-form {
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        padding: 60px;
+        border-radius: 15px;
+        box-shadow: 0 15px 35px rgba(10, 36, 99, 0.15);
+        color: white;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .contact-form::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url("https://images.unsplash.com/photo-1589829085413-56de8ae18c73?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80")
+          no-repeat center center/cover;
+        opacity: 0.1;
+        z-index: 0;
+      }
+
+      .contact-form-content {
+        position: relative;
+        z-index: 1;
+      }
+
+      .contact-form h3 {
+        font-size: 2.5rem;
+        color: white;
+        margin-bottom: 15px;
+        font-weight: 700;
+        text-align: center;
+      }
+
+      .contact-form p {
+        font-size: 1.2rem;
+        color: rgba(255, 255, 255, 0.9);
+        margin-bottom: 40px;
+        text-align: center;
+        max-width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .form-container {
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+        margin-bottom: 25px;
+      }
+
+      .form-group {
+        margin-bottom: 25px;
+      }
+
+      .form-group.full-width {
+        grid-column: 1 / -1;
+      }
+
+      .form-group label {
+        display: block;
+        margin-bottom: 10px;
+        font-weight: 600;
+        color: white;
+        font-size: 1.1rem;
+      }
+
+      .form-group input,
+      .form-group textarea,
+      .form-group select {
+        width: 100%;
+        padding: 18px 25px;
+        border: none;
+        border-radius: 8px;
+        font-size: 1.1rem;
+        transition: all 0.3s ease;
+        background-color: rgba(255, 255, 255, 0.9);
+        font-family: "Source Sans Pro", sans-serif;
+        color: var(--dark);
+      }
+
+      .form-group input:focus,
+      .form-group textarea:focus,
+      .form-group select:focus {
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
+        background-color: white;
+      }
+
+      .form-group textarea {
+        resize: vertical;
+        min-height: 150px;
+      }
+
+      .form-checkbox {
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 30px;
+      }
+
+      .form-checkbox input {
+        margin-right: 15px;
+        margin-top: 5px;
+        transform: scale(1.2);
+      }
+
+      .form-checkbox label {
+        font-size: 1rem;
+        color: rgba(255, 255, 255, 0.9);
+        line-height: 1.5;
+      }
+
+      .form-checkbox a {
+        color: var(--gold);
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .form-checkbox a:hover {
+        text-decoration: underline;
+      }
+
+      .form-submit {
+        text-align: center;
+        margin-top: 20px;
+      }
+
+      .form-submit .btn {
+        background-color: var(--gold);
+        color: var(--primary);
+        font-size: 1.2rem;
+        padding: 18px 40px;
+        border: none;
+        cursor: pointer;
+        font-weight: 700;
+        box-shadow: 0 8px 25px rgba(214, 158, 46, 0.4);
+      }
+
+      .form-submit .btn:hover {
+        background-color: #f6d55c;
+        transform: translateY(-3px);
+        box-shadow: 0 12px 30px rgba(214, 158, 46, 0.5);
+      }
+
+      /* Footer */
+      footer {
+        background-color: var(--primary);
+        color: white;
+        padding: 70px 0 20px;
+      }
+
+      .footer-content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 50px;
+        margin-bottom: 50px;
+      }
+
+      .footer-column h3 {
+        font-size: 1.5rem;
+        margin-bottom: 25px;
+        color: white;
+        position: relative;
+        padding-bottom: 15px;
+        font-family: "Playfair Display", serif;
+      }
+
+      .footer-column h3::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 50px;
+        height: 3px;
+        background-color: var(--gold);
+      }
+
+      .footer-column p {
+        margin-bottom: 20px;
+        color: rgba(255, 255, 255, 0.8);
+        font-size: 1rem;
+        line-height: 1.7;
+      }
+
+      .footer-column ul {
+        list-style: none;
+      }
+
+      .footer-column ul li {
+        margin-bottom: 12px;
+      }
+
+      .footer-column ul li a {
+        color: rgba(255, 255, 255, 0.8);
+        text-decoration: none;
+        transition: all 0.3s ease;
+        font-size: 1rem;
+        display: inline-block;
+      }
+
+      .footer-column ul li a:hover {
+        color: var(--gold);
+        transform: translateX(5px);
+      }
+
+      .social-links {
+        display: flex;
+        gap: 15px;
+        margin-top: 25px;
+      }
+
+      .social-links a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 45px;
+        height: 45px;
+        background-color: rgba(255, 255, 255, 0.1);
+        color: white;
+        border-radius: 50%;
+        transition: all 0.3s ease;
+      }
+
+      .social-links a:hover {
+        background-color: var(--gold);
+        transform: translateY(-5px);
+      }
+
+      .copyright {
+        text-align: center;
+        padding-top: 30px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 0.95rem;
+      }
+
+      /* Notification Toast */
+      .toast {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        background-color: var(--primary);
+        color: white;
+        padding: 18px 30px;
+        border-radius: 8px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        transform: translateY(100px);
+        opacity: 0;
+        transition: all 0.4s ease;
+        z-index: 1000;
+        font-weight: 500;
+      }
+
+      .toast.show {
+        transform: translateY(0);
+        opacity: 1;
+      }
+
+      
+      @media (max-width: 992px) {
+        .hero h2 {
+          font-size: 3rem;
+        }
+
+        .hero p {
+          font-size: 1.2rem;
+        }
+
+        .about-content {
+          flex-direction: column;
+        }
+
+        .stats-container {
+          flex-wrap: wrap;
+        }
+
+        .stat-item {
+          flex: 1 1 calc(50% - 15px);
+          margin-bottom: 20px;
+        }
+
+        .form-row {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .header-container {
+          flex-direction: column;
+          gap: 20px;
+        }
+
+        nav ul {
+          flex-wrap: wrap;
+          justify-content: center;
+        }
+
+        nav ul li {
+          margin: 5px 15px;
+        }
+
+        .contact-info {
+          justify-content: center;
+          flex-wrap: wrap;
+        }
+
+        .contact-info a {
+          margin: 5px 10px;
+        }
+
+        .hero {
+          height: 600px;
+        }
+
+        .hero h2 {
+          font-size: 2.5rem;
+        }
+
+        .hero p {
+          font-size: 1.1rem;
+        }
+
+        .section-title h2 {
+          font-size: 2.2rem;
+        }
+
+        .btn-outline {
+          margin-left: 0;
+          margin-top: 15px;
+        }
+
+        .practice-grid,
+        .offices-grid,
+        .team-grid,
+        .testimonials-container {
+          grid-template-columns: 1fr;
+        }
+
+        .contact-items {
+          grid-template-columns: 1fr;
+        }
+
+        .contact-form {
+          padding: 40px 30px;
+        }
+
+        .contact-form h3 {
+          font-size: 2rem;
+        }
+
+        .footer-content {
+          grid-template-columns: 1fr;
+          text-align: center;
+        }
+
+        .footer-column h3::after {
+          left: 50%;
+          transform: translateX(-50%);
+        }
+
+        .social-links {
+          justify-content: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container header-container">
+        <div class="logo">
+          <i class="fas fa-balance-scale"></i>
+          <h1>Boston Legal <span>Group</span></h1>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#practice">Practice Areas</a></li>
+            <li><a href="#offices">Offices</a></li>
+            <li><a href="#team">Our Team</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="contact-info">
+          <a href="tel:6175551234"
+            ><i class="fas fa-phone"></i> (617) 555-1234</a
+          >
+          <a href="mailto:info@bostonlegalgroup.com"
+            ><i class="fas fa-envelope"></i> Email</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h2>Excellence in Legal Representation</h2>
+        <p>
+          Massachusetts' premier law firm with offices throughout the state,
+          providing exceptional legal services for over 30 years
+        </p>
+        <a href="#contact" class="btn">Schedule Consultation</a>
+        <a href="#practice" class="btn btn-outline">Our Practice Areas</a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="section-title">
+          <h2>About Boston Legal Group</h2>
+          <p>Massachusetts' trusted legal partner with a statewide presence</p>
+        </div>
+        <div class="about-content">
+          <div class="about-text">
+            <h3>Unparalleled Legal Excellence Since 1990</h3>
+            <p>
+              Boston Legal Group has been a cornerstone of Massachusetts' legal
+              landscape for over <span class="highlight">30 years</span>.
+              Founded in Boston with a vision to provide accessible,
+              high-quality legal services across the state, we have grown to
+              become one of Massachusetts' most respected law firms with offices
+              in Boston, Worcester, Springfield, Cape Cod, Lowell, and New
+              Bedford.
+            </p>
+            <p>
+              Our firm is built on a foundation of integrity, expertise, and
+              unwavering commitment to our clients. We specialize in complex
+              litigation, corporate law, personal injury, and family law,
+              serving individuals, families, and businesses throughout
+              Massachusetts.
+            </p>
+            <p>
+              At Boston Legal Group, we believe in transparent operations and
+              clear communication. Our attorneys work collaboratively to provide
+              comprehensive legal solutions tailored to each client's unique
+              needs. We combine deep legal knowledge with practical experience
+              to achieve the best possible outcomes for our clients.
+            </p>
+
+            <div class="stats-container">
+              <div class="stat-item">
+                <i class="fas fa-gavel"></i>
+                <h4>30+</h4>
+                <p>Years Experience</p>
+              </div>
+              <div class="stat-item">
+                <i class="fas fa-users"></i>
+                <h4>65+</h4>
+                <p>Expert Attorneys</p>
+              </div>
+              <div class="stat-item">
+                <i class="fas fa-trophy"></i>
+                <h4>98%</h4>
+                <p>Client Satisfaction</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-image">
+            <img
+              src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"
+              alt="Boston Legal Group office"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Practice Areas Section -->
+    <section id="practice" class="practice-areas">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Practice Areas</h2>
+          <p>Comprehensive legal services across multiple practice areas</p>
+        </div>
+        <div class="practice-grid">
+          <div class="practice-card">
+            <div class="practice-card-header">
+              <i class="fas fa-briefcase"></i>
+              <h3>Corporate Law</h3>
+            </div>
+            <div class="practice-card-content">
+              <p>
+                Our corporate law team provides comprehensive legal services to
+                businesses of all sizes. From formation and structuring to
+                mergers and acquisitions, we guide businesses through complex
+                legal landscapes. Our expertise includes contract negotiation,
+                corporate governance, securities regulation, and compliance
+                matters.
+              </p>
+              <a href="#contact"
+                >Learn More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="practice-card">
+            <div class="practice-card-header">
+              <i class="fas fa-user-injured"></i>
+              <h3>Personal Injury</h3>
+            </div>
+            <div class="practice-card-content">
+              <p>
+                Our personal injury attorneys fight for the rights of those
+                injured due to negligence. We handle cases involving motor
+                vehicle accidents, medical malpractice, workplace injuries, and
+                slip and fall incidents. Our team works tirelessly to secure
+                maximum compensation for medical expenses, lost wages, and pain
+                and suffering.
+              </p>
+              <a href="#contact"
+                >Learn More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="practice-card">
+            <div class="practice-card-header">
+              <i class="fas fa-home"></i>
+              <h3>Real Estate Law</h3>
+            </div>
+            <div class="practice-card-content">
+              <p>
+                Our real estate practice covers all aspects of property law in
+                Massachusetts. We represent buyers, sellers, developers, and
+                investors in residential and commercial transactions. Our
+                services include contract review, title examination, closing
+                representation, landlord-tenant disputes, and zoning issues.
+              </p>
+              <a href="#contact"
+                >Learn More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="practice-card">
+            <div class="practice-card-header">
+              <i class="fas fa-heart"></i>
+              <h3>Family Law</h3>
+            </div>
+            <div class="practice-card-content">
+              <p>
+                Our compassionate family law attorneys guide clients through
+                sensitive family matters with dignity and respect. We handle
+                divorce, child custody, support agreements, adoption, and
+                domestic violence cases. Our approach prioritizes the well-being
+                of families while protecting our clients' rights and interests.
+              </p>
+              <a href="#contact"
+                >Learn More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="practice-card">
+            <div class="practice-card-header">
+              <i class="fas fa-landmark"></i>
+              <h3>Estate Planning</h3>
+            </div>
+            <div class="practice-card-content">
+              <p>
+                Our estate planning team helps individuals and families protect
+                their assets and provide for their loved ones. We create
+                comprehensive estate plans including wills, trusts, powers of
+                attorney, and healthcare directives. We also assist with probate
+                administration and estate litigation when necessary.
+              </p>
+              <a href="#contact"
+                >Learn More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="practice-card">
+            <div class="practice-card-header">
+              <i class="fas fa-balance-scale"></i>
+              <h3>Criminal Defense</h3>
+            </div>
+            <div class="practice-card-content">
+              <p>
+                Our criminal defense attorneys provide aggressive representation
+                for clients facing criminal charges. We handle cases ranging
+                from misdemeanors to serious felonies, including DUI, drug
+                offenses, assault, and white-collar crimes. We protect our
+                clients' rights at every stage of the legal process.
+              </p>
+              <a href="#contact"
+                >Learn More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Offices Section -->
+    <section id="offices" class="offices">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Offices</h2>
+          <p>
+            Conveniently located throughout Massachusetts to serve you better
+          </p>
+        </div>
+        <div class="offices-grid">
+          <div class="office-card">
+            <div class="office-card-img">
+              <img
+                src="https://images.unsplash.com/photo-1486754735734-325b5831c3ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"
+                alt="Boston Office"
+              />
+            </div>
+            <div class="office-card-content">
+              <h3>Boston Headquarters</h3>
+              <p>
+                <i class="fas fa-map-marker-alt"></i> 100 Federal Street,
+                Boston, MA 02110
+              </p>
+              <p><i class="fas fa-phone"></i> (617) 555-1234</p>
+              <p><i class="fas fa-envelope"></i> boston@bostonlegalgroup.com</p>
+              <p><i class="fas fa-clock"></i> Mon-Fri: 8:00 AM - 6:00 PM</p>
+            </div>
+          </div>
+          <div class="office-card">
+            <div class="office-card-img">
+              <img
+                src="https://images.unsplash.com/photo-1486754735734-325b5831c3ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"
+                alt="Worcester Office"
+              />
+            </div>
+            <div class="office-card-content">
+              <h3>Worcester Office</h3>
+              <p>
+                <i class="fas fa-map-marker-alt"></i> 340 Main Street,
+                Worcester, MA 01608
+              </p>
+              <p><i class="fas fa-phone"></i> (508) 555-5678</p>
+              <p>
+                <i class="fas fa-envelope"></i> worcester@bostonlegalgroup.com
+              </p>
+              <p><i class="fas fa-clock"></i> Mon-Fri: 8:30 AM - 5:30 PM</p>
+            </div>
+          </div>
+          <div class="office-card">
+            <div class="office-card-img">
+              <img
+                src="https://images.unsplash.com/photo-1486754735734-325b5831c3ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"
+                alt="Springfield Office"
+              />
+            </div>
+            <div class="office-card-content">
+              <h3>Springfield Office</h3>
+              <p>
+                <i class="fas fa-map-marker-alt"></i> 1350 Main Street,
+                Springfield, MA 01103
+              </p>
+              <p><i class="fas fa-phone"></i> (413) 555-9012</p>
+              <p>
+                <i class="fas fa-envelope"></i> springfield@bostonlegalgroup.com
+              </p>
+              <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 5:00 PM</p>
+            </div>
+          </div>
+          <div class="office-card">
+            <div class="office-card-img">
+              <img
+                src="https://images.unsplash.com/photo-1486754735734-325b5831c3ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"
+                alt="Cape Cod Office"
+              />
+            </div>
+            <div class="office-card-content">
+              <h3>Cape Cod Office</h3>
+              <p>
+                <i class="fas fa-map-marker-alt"></i> 367 Main Street, Hyannis,
+                MA 02601
+              </p>
+              <p><i class="fas fa-phone"></i> (508) 555-3456</p>
+              <p>
+                <i class="fas fa-envelope"></i> capecod@bostonlegalgroup.com
+              </p>
+              <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 5:00 PM</p>
+            </div>
+          </div>
+          <div class="office-card">
+            <div class="office-card-img">
+              <img
+                src="https://images.unsplash.com/photo-1486754735734-325b5831c3ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"
+                alt="Lowell Office"
+              />
+            </div>
+            <div class="office-card-content">
+              <h3>Lowell Office</h3>
+              <p>
+                <i class="fas fa-map-marker-alt"></i> 50 Merrimack Street,
+                Lowell, MA 01852
+              </p>
+              <p><i class="fas fa-phone"></i> (978) 555-7890</p>
+              <p><i class="fas fa-envelope"></i> lowell@bostonlegalgroup.com</p>
+              <p><i class="fas fa-clock"></i> Mon-Fri: 8:30 AM - 5:00 PM</p>
+            </div>
+          </div>
+          <div class="office-card">
+            <div class="office-card-img">
+              <img
+                src="https://images.unsplash.com/photo-1486754735734-325b5831c3ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"
+                alt="New Bedford Office"
+              />
+            </div>
+            <div class="office-card-content">
+              <h3>New Bedford Office</h3>
+              <p>
+                <i class="fas fa-map-marker-alt"></i> 700 Pleasant Street, New
+                Bedford, MA 02740
+              </p>
+              <p><i class="fas fa-phone"></i> (508) 555-2345</p>
+              <p>
+                <i class="fas fa-envelope"></i> newbedford@bostonlegalgroup.com
+              </p>
+              <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 5:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Legal Team</h2>
+          <p>Meet our experienced attorneys and legal professionals</p>
+        </div>
+        <div class="team-grid">
+          <div class="team-member">
+            <div class="team-member-img">
+              <img
+                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                alt="Robert Sullivan"
+              />
+            </div>
+            <div class="team-member-content">
+              <h3>Robert Sullivan</h3>
+              <h4>Managing Partner</h4>
+              <p>
+                Robert founded Boston Legal Group in 1990 and has over 35 years
+                of experience in corporate law and complex litigation. He is a
+                graduate of Harvard Law School and has been recognized as one of
+                Massachusetts' top attorneys.
+              </p>
+              <div class="team-member-social">
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="team-member">
+            <div class="team-member-img">
+              <img
+                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                alt="Elizabeth Chen"
+              />
+            </div>
+            <div class="team-member-content">
+              <h3>Elizabeth Chen</h3>
+              <h4>Partner, Personal Injury</h4>
+              <p>
+                Elizabeth specializes in personal injury law with a focus on
+                medical malpractice and catastrophic injury cases. She has
+                secured numerous multi-million dollar verdicts and settlements
+                for her clients throughout Massachusetts.
+              </p>
+              <div class="team-member-social">
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="team-member">
+            <div class="team-member-img">
+              <img
+                src="https://images.unsplash.com/photo-1557862921-37829c790f19?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                alt="Michael O'Connor"
+              />
+            </div>
+            <div class="team-member-content">
+              <h3>Michael O'Connor</h3>
+              <h4>Partner, Corporate Law</h4>
+              <p>
+                Michael leads our corporate law practice, advising businesses on
+                formation, mergers and acquisitions, securities, and compliance
+                matters. He has represented numerous Fortune 500 companies and
+                emerging businesses.
+              </p>
+              <div class="team-member-social">
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="team-member">
+            <div class="team-member-img">
+              <img
+                src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                alt="Sarah Johnson"
+              />
+            </div>
+            <div class="team-member-content">
+              <h3>Sarah Johnson</h3>
+              <h4>Partner, Family Law</h4>
+              <p>
+                Sarah is a compassionate family law attorney with extensive
+                experience in divorce, child custody, and adoption cases. She is
+                known for her ability to resolve complex family matters while
+                minimizing conflict and emotional stress.
+              </p>
+              <div class="team-member-social">
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="team-member">
+            <div class="team-member-img">
+              <img
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                alt="David Rodriguez"
+              />
+            </div>
+            <div class="team-member-content">
+              <h3>David Rodriguez</h3>
+              <h4>Partner, Criminal Defense</h4>
+              <p>
+                David is a former prosecutor who now dedicates his practice to
+                criminal defense. He has successfully defended clients in
+                high-profile cases and is known for his strategic approach and
+                courtroom prowess.
+              </p>
+              <div class="team-member-social">
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="team-member">
+            <div class="team-member-img">
+              <img
+                src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                alt="Jennifer Williams"
+              />
+            </div>
+            <div class="team-member-content">
+              <h3>Jennifer Williams</h3>
+              <h4>Partner, Real Estate Law</h4>
+              <p>
+                Jennifer specializes in complex real estate transactions and
+                land use matters. She has represented major developers and
+                institutional clients in some of Massachusetts' most significant
+                real estate projects.
+              </p>
+              <div class="team-member-social">
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="team-member">
+            <div class="team-member-img">
+              <img
+                src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                alt="Amanda Thompson"
+              />
+            </div>
+            <div class="team-member-content">
+              <h3>Amanda Thompson</h3>
+              <h4>Senior Attorney, Estate Planning</h4>
+              <p>
+                Amanda focuses on estate planning and probate law, helping
+                clients protect their assets and provide for their families. She
+                is particularly skilled in handling complex estates and trust
+                administration.
+              </p>
+              <div class="team-member-social">
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="team-member">
+            <div class="team-member-img">
+              <img
+                src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                alt="Richard Kim"
+              />
+            </div>
+            <div class="team-member-content">
+              <h3>Richard Kim</h3>
+              <h4>Senior Paralegal</h4>
+              <p>
+                Richard is a senior paralegal with over 15 years of experience
+                supporting our litigation team. He is known for his exceptional
+                research skills and ability to manage complex case files
+                efficiently.
+              </p>
+              <div class="team-member-social">
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <div class="section-title">
+          <h2>Client Testimonials</h2>
+          <p>Hear from clients we've successfully represented</p>
+        </div>
+        <div class="testimonials-container">
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p>
+                Boston Legal Group provided exceptional representation during my
+                complex business acquisition. Their attention to detail and
+                strategic approach ensured a smooth transaction. I couldn't be
+                more satisfied with their services.
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <img
+                src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+                alt="James Wilson"
+              />
+              <div class="testimonial-author-info">
+                <h4>James Wilson</h4>
+                <p>CEO, Tech Innovations Inc.</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p>
+                After my car accident, I was overwhelmed with medical bills and
+                insurance companies. The personal injury team at Boston Legal
+                Group fought tirelessly for my rights and secured a settlement
+                that covered all my expenses and more.
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <img
+                src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+                alt="Jennifer Martinez"
+              />
+              <div class="testimonial-author-info">
+                <h4>Jennifer Martinez</h4>
+                <p>Personal Injury Client</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p>
+                Going through a divorce is emotionally challenging, but Sarah
+                Johnson and the family law team provided compassionate guidance
+                throughout the process. They helped me achieve a fair settlement
+                while protecting my children's best interests.
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <img
+                src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+                alt="David Thompson"
+              />
+              <div class="testimonial-author-info">
+                <h4>David Thompson</h4>
+                <p>Family Law Client</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-title">
+          <h2>Contact Us</h2>
+          <p>Schedule a consultation with our experienced legal team</p>
+        </div>
+        <div class="contact-container">
+          <div class="contact-info">
+            <h3>Get In Touch</h3>
+            <div class="contact-items">
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div class="contact-item-text">
+                  <h4>Boston Headquarters</h4>
+                  <p>100 Federal Street<br />Boston, MA 02110</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <div class="contact-item-text">
+                  <h4>Phone</h4>
+                  <p>(617) 555-1234</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <div class="contact-item-text">
+                  <h4>Email</h4>
+                  <p>info@bostonlegalgroup.com</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-clock"></i>
+                <div class="contact-item-text">
+                  <h4>Business Hours</h4>
+                  <p>
+                    Monday - Friday: 8:00 AM - 6:00 PM<br />Saturday: By
+                    Appointment<br />Sunday: Closed
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form">
+            <div class="contact-form-content">
+              <h3>Schedule a Consultation</h3>
+              <p>
+                Our experienced attorneys are ready to provide you with expert
+                legal advice. Fill out the form below, and we'll contact you
+                promptly to schedule your consultation.
+              </p>
+
+              <div class="form-container">
+                <form id="consultationForm">
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="name">Full Name</label>
+                      <input type="text" id="name" name="name" required />
+                    </div>
+                    <div class="form-group">
+                      <label for="email">Email Address</label>
+                      <input type="email" id="email" name="email" required />
+                    </div>
+                  </div>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="phone">Phone Number</label>
+                      <input type="tel" id="phone" name="phone" required />
+                    </div>
+                    <div class="form-group">
+                      <label for="practice">Practice Area</label>
+                      <select id="practice" name="practice" required>
+                        <option value="">Select a practice area</option>
+                        <option value="corporate">Corporate Law</option>
+                        <option value="personal-injury">Personal Injury</option>
+                        <option value="real-estate">Real Estate Law</option>
+                        <option value="family">Family Law</option>
+                        <option value="estate">Estate Planning</option>
+                        <option value="criminal">Criminal Defense</option>
+                        <option value="other">Other</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="form-group full-width">
+                    <label for="message">Case Details</label>
+                    <textarea
+                      id="message"
+                      name="message"
+                      placeholder="Please provide details about your legal matter..."
+                    ></textarea>
+                  </div>
+                  <div class="form-checkbox">
+                    <input type="checkbox" id="terms" name="terms" required />
+                    <label for="terms"
+                      >I agree to the <a href="#">Terms of Service</a> and
+                      <a href="#">Privacy Policy</a></label
+                    >
+                  </div>
+                  <div class="form-submit">
+                    <button type="submit" class="btn">
+                      Schedule Consultation
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3>Boston Legal Group</h3>
+            <p>
+              Massachusetts' premier law firm with over 30 years of experience
+              providing exceptional legal services across the state. Committed
+              to excellence, integrity, and client satisfaction.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#practice">Practice Areas</a></li>
+              <li><a href="#offices">Our Offices</a></li>
+              <li><a href="#team">Our Team</a></li>
+              <li><a href="#contact">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Practice Areas</h3>
+            <ul>
+              <li><a href="#practice">Corporate Law</a></li>
+              <li><a href="#practice">Personal Injury</a></li>
+              <li><a href="#practice">Real Estate Law</a></li>
+              <li><a href="#practice">Family Law</a></li>
+              <li><a href="#practice">Estate Planning</a></li>
+              <li><a href="#practice">Criminal Defense</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Contact Info</h3>
+            <ul>
+              <li>
+                <i class="fas fa-map-marker-alt"></i> 100 Federal Street,
+                Boston, MA 02110
+              </li>
+              <li><i class="fas fa-phone"></i> (617) 555-1234</li>
+              <li><i class="fas fa-envelope"></i> info@bostonlegalgroup.com</li>
+            </ul>
+          </div>
+        </div>
+        <div class="copyright">
+          <p>
+            &copy; 2023 Boston Legal Group. All Rights Reserved. This website is
+            for informational purposes only. Using this site or communicating
+            with Boston Legal Group through this site does not form an
+            attorney/client relationship.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+      Your consultation request has been submitted successfully! We'll contact
+      you shortly.
+    </div>
+
+    <script>
+      // Smooth scrolling for navigation links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            window.scrollTo({
+              top: target.offsetTop - 80,
+              behavior: "smooth",
+            });
+          }
+        });
+      });
+
+      // Form submission
+      document
+        .getElementById("consultationForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          // Get form values
+          const name = document.getElementById("name").value;
+          const email = document.getElementById("email").value;
+          const phone = document.getElementById("phone").value;
+          const practice = document.getElementById("practice").value;
+          const message = document.getElementById("message").value;
+          const terms = document.getElementById("terms").checked;
+
+          // Show toast notification
+          const toast = document.getElementById("toast");
+          toast.classList.add("show");
+
+          // Reset form
+          this.reset();
+
+          // Hide toast after 5 seconds
+          setTimeout(() => {
+            toast.classList.remove("show");
+          }, 5000);
+
+          // PLACEHOLDER: send the form data to your server here
+          console.log({
+            name,
+            email,
+            phone,
+            practice,
+            message,
+            terms,
+          });
+        });
+    </script>
+  </body>
+</html>
